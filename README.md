@@ -89,9 +89,9 @@ Software-Testing-and-Test-Automation/
 │   └── test_login.py
 │
 ├── Loginpage_testcase.xlsx
-├── README.md
+├── requirement
 ├── .gitignore
-└── requirements.txt
+└── README.md
 ```
 
 ## 9. Installation and Execution Steps
