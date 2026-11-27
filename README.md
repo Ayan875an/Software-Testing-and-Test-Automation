@@ -76,21 +76,22 @@ Test steps:
 ## 8. Project Structure
 
 ```text
-Login-Test-Automation/
+Software-Testing-and-Test-Automation/
 │
-├── INT2/
-│   ├── basepage/
-│   │   └── basepage.py
-│   ├── pages/
-│   │   └── login_page.py
-│   └── test/
-│       ├── conftest.py
-│       └── test_login.py
+├── basepage/
+│   └── basepage.py
+│
+├── pages/
+│   └── login_page.py
+│
+├── test/
+│   ├── conftest.py
+│   └── test_login.py
 │
 ├── Loginpage_testcase.xlsx
-├── requirements.txt
+├── README.md
 ├── .gitignore
-└── README.md
+└── requirements.txt
 ```
 
 ## 9. Installation and Execution Steps
