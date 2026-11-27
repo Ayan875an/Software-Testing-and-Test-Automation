@@ -89,7 +89,7 @@ Software-Testing-and-Test-Automation/
 │   └── test_login.py
 │
 ├── Loginpage_testcase.xlsx
-├── requirement
+├── requirements.txt
 ├── .gitignore
 └── README.md
 ```
@@ -97,7 +97,6 @@ Software-Testing-and-Test-Automation/
 ## 9. Installation and Execution Steps
 
 ### Prerequisites
-
 - Python 3.10 or above
 - Google Chrome browser
 - pip package manager
@@ -105,13 +104,13 @@ Software-Testing-and-Test-Automation/
 ### Step 1: Clone the repository
 
 ```bash
-git clone https://github.com/Ayan875an/Software-Testing-and-Test-Automation
+git clone https://github.com/Ayan875an/Software-Testing-and-Test-Automation.git
 ```
 
 ### Step 2: Navigate to the project directory
 
 ```bash
-cd Login-Test-Automation
+cd Software-Testing-and-Test-Automation
 ```
 
 ### Step 3: Install dependencies
@@ -123,10 +122,10 @@ pip install -r requirements.txt
 ### Step 4: Execute the automation script
 
 ```bash
-python -m pytest -v INT2/test/test_login.py
+python -m pytest -v test/test_login.py
 ```
 
-### Step 5: Check the execution result
+### Step 5: Check execution result
 
 Pytest displays the execution status in the terminal.
 
